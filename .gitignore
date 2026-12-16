@@ -1,0 +1,32 @@
+# Build
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.dll
+*.exe
+*.pdb
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# Cấu hình chỉ có trên máy cá nhân (chứa mật khẩu MySQL thật)
+appsettings.Development.json
+appsettings.*.local.json
+
+# Rác
+*.log
+*.db
+*.sqlite
+*.zip
+*.rar
+*.pdf
+*.tmp
+.DS_Store
+Thumbs.db
+TestResults/
